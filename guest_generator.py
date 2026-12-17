@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-DEV SAMIN GLORY — Fast & Stable Guest Account Generator, Bio Updater & Clan Join Helper
+DEV ABIR GLORY — Fast & Stable Guest Account Generator, Bio Updater & Clan Join Helper
 - Direct-IP Sequential Pacing & Debounced 429 Circuit Breaker (fast-fail, no multi-minute hang)
 - Rotating HTTP/HTTPS proxy support (PROXY_URLS env or data/proxies.txt)
 - Strict batch deadline to avoid exceeding GENERATE_BATCH_TIMEOUT
@@ -87,7 +87,7 @@ class Config:
     APP_ID = 100067
     RELEASE_VER = "OB56"
     GAME_VERSION = "1.135.1"
-    GAME_VERSION_CODE = "2019121229"
+    GAME_VERSION_CODE = "2019121489"
     GA_SV = str(int(time.time()))
     UNITY_VERSION = "2018.4.12f1"
 
@@ -104,9 +104,9 @@ class Config:
         "SAC": "es", "LK": "en", "VN": "vi", "BR": "pt", "NA": "en"
     }
 
-    BRAND = "Developer samin"
-    PASSWORD_PREFIX = "samin"
-    NICK_PREFIX = "samin"
+    BRAND = "Developer Abir"
+    PASSWORD_PREFIX = "ABIR"
+    NICK_PREFIX = "ᴀʙɪʀ"
 
 
 REGIONAL_IPS = {
